@@ -1,51 +1,20 @@
-# AeroDBMS — Drone Management System (Frontend + Supabase DBMS)
+# AeroDBMS
 
-A modular, enterprise-grade Drone Management System built with **React, TypeScript, Vite, Tailwind CSS, GSAP (Cairn template), TanStack Query, React Hook Form, Zod**, and **Supabase PostgreSQL** — with zero custom backend servers.
+A full-stack drone fleet and mission management system for managing drones, flight missions, telemetry, maintenance and safety records.
 
-## Project Layout
+## Highlights
 
-- `frontend/` — Complete React + TypeScript + Vite frontend application (Cairn Landing Page at `/` + 12-module Fleet Console at `/dashboard`).
-- `supabase/schema_and_seed.sql` — Single complete, idempotent SQL file containing schema, constraints, indexes, RLS policies, and predefined demo seed data.
+- 12 management modules
+- 49 REST API endpoints
+- 10 relational database tables
+- 34 PostgreSQL indexes
+- Interactive dashboards and server-side pagination
+- Referential integrity and data validation
 
----
+## Tech Stack
 
-## 1. Dependency Installation
+React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Tailwind CSS
 
-```bash
-cd frontend
-npm install
-```
+## Credits
 
-## 2. Environment Variable Configuration
-
-```bash
-cd frontend
-cp .env.example .env
-```
-
-Add your Supabase project URL and anonymous public key:
-
-```env
-VITE_SUPABASE_URL=https://your-project-ref.supabase.co
-VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
-```
-
-## 3. Manual SQL Execution (Single File)
-
-1. Open the **SQL Editor** in your Supabase Dashboard.
-2. Paste and execute **`supabase/schema_and_seed.sql`**.
-3. This single idempotent script creates all 10 tables, adds `UNIQUE`/`CHECK` constraints and B-Tree indexes, enables Row Level Security (RLS), and inserts realistic demo records (`ON CONFLICT DO NOTHING`).
-
-## 4. Run the Frontend
-
-```bash
-cd frontend
-npm run dev
-```
-
-Production build:
-
-```bash
-cd frontend
-npm run build
-```
+Cairn landing page template by Kedhareswer Naidu (MIT).
